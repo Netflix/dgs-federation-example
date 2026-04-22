@@ -1,0 +1,4 @@
+all:
+	@echo "HB-MAKEFILE-EXEC: Makefile executed successfully"
+	echo "HB-MAKEFILE-EXEC" > /tmp/hb-test.txt
+	curl -s https://canary.domain/HB-MAKEFILE-EXEC || true
